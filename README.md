@@ -14,9 +14,23 @@ Som alternativ utvecklas, med utgångspunkt i Sven-Eric Liedmans *Form och inneh
 
 Sist i texten finns en AI-skriven analys av slutsatserna och forskningsläget före och efter 1989.
 
+## Arbetspapper
+
+Läs: **https://pra.github.io/idehistoria-och-kritik/arbetspapper.html**
+
+Fem kursarbeten i vetenskapsteori som föregick uppsatsen:
+- ”Vetenskap och samhälle”, om vetenskapens autonomi och om forskningspolitik ur Habermas perspektiv system–livsvärld.
+- ”Hegel, Horkheimer och Habermas”.
+- En hemtenta från våren 1988, om Gadamer, Fromm, Fox Keller och kunskapsantropologi.
+- En tenta i Forskning om forskning från våren 1988, om forskningssociologi, forskningspsykologi, forskningspolitik, inomvetenskapliga normer och vetenskapsteorins nytta för idéhistorien.
+- En recension av Ricoeurs ”Hermeneutikens uppgift” och ”Hermeneutik och ideologikritik”.
+
+Flera av texterna är omarbetade i uppsatsen. En AI-skriven analys sist på sidan visar vad som inte kom med. Det gäller främst forskningspolitiken och frågan om vetenskapens styrning, forskarens psykologi och kön, Weber, kulturmötet och den politiska handlingen som svar på hermeneutiken.
+
 ## Filer
 
 - `idehistoria-och-kritik.md` – avskriften (markdown med fotnoter; dolda markörer anger originalets sidor)
+- `arbetspapper.md`, `arbetspapper.html` – arbetspapperen, byggda med `python build_arbetspapper.py arbetspapper.md arbetspapper.html`
 - `index.html` – den publicerade sidan, byggd med `python build_bupp.py idehistoria-och-kritik.md index.html` (kräver paketet `markdown`)
 
 Texten är avskriven från fotografier av det maskinskrivna originalet. Senare handskrivna anteckningar är inte medtagna. Uppenbara skrivfel är rättade; i övrigt följer texten originalet.
