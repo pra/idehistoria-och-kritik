@@ -700,7 +700,7 @@ Argumentet går i fem steg:
 
 ### Håller slutsatserna?
 
-**Diagnosen är träffande.** Att immanent idéhistoria och reduktionistisk kunskapssociologi är två sidor av samma misstag var en etablerad tanke i den kritiska teorin. Men uppsatsen formulerar den ovanligt skarpt. Spegelformuleringen om det relativa och det absoluta är uppsatsens bästa enskilda mening.
+**Diagnosen är träffande.** Att immanent idéhistoria och reduktionistisk kunskapssociologi är två sidor av samma misstag var en etablerad tanke i den kritiska teorin. Men uppsatsen formulerar den ovanligt skarpt. Den bärande formuleringen kommer i sammanfattningen på s. 48: med en omvändning av Hegels tes om upplysningen, att det rent yttre också är det rent inre, blir det i kunskapssociologin så att ”det rent relativa är också det rent absoluta”. Det är uppsatsens skarpaste enskilda formulering.
 
 **Det mest självständiga greppet är uppdelningen i en ontologisk och en epistemologisk relation.** Den är ett svar på det regressproblem som Liedman själv kallar den ”ideologiska löken”: varje innehåll vi blottlägger måste formuleras och blir därmed en ny form. Uppsatsen accepterar regressen på kunskapsnivån men stoppar den på den ontologiska nivån. Under alla former finns materien, ”bakom våra ryggar och i största tysthet”. Strukturen är i praktiken densamma som den Roy Bhaskar och den kritiska realismen gjorde känd:
 
